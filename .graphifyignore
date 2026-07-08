@@ -1,0 +1,20 @@
+# Dependency directories
+node_modules/
+.vinxi/
+.tanstack/
+.nitro/
+.wrangler/
+
+# Build outputs
+dist/
+dist-ssr/
+.output/
+
+# IDE files
+.vscode/
+.idea/
+.lovable/
+.agents/
+
+# Graphify outputs
+graphify-out/
